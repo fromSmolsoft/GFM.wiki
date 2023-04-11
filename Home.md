@@ -24,4 +24,5 @@ In my case it reduced n. of filter from 160 to 80.
 ## Theme
 It runs (for now only) dark theme. 
 
-## It released under
+## Licence
+GFM is licensed under the [ GNU Lesser General Public License v2.1 ](https://github.com/fromSmolsoft/GFM/blob/7f1934e27cce7bb18b09dc1b8f18466d8c93854e/LICENSE#L1)
